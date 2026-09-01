@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is Swastika and I'm a Full-Stack Developer and a Full-time Learner :></p>
+<p align="left">My name is Swastika and I'm a Software Engineer Beginner and a Full-time Learner :></p>
 
 ###
 
