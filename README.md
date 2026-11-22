@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://swastikasinha.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-5C3E72?style=for-the-badge" alt="Visit my portfolio" /></a>
   <a href="https://github.com/Swastika8?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_MY_WORK-272342?style=for-the-badge&logo=github&logoColor=white" alt="Explore my work" /></a>
   <a href="mailto:swastika.sinha137@gmail.com"><img src="https://img.shields.io/badge/SAY_HELLO-895FA7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
   <img src="https://img.shields.io/badge/BASED_IN-PUNE%2C_INDIA-36556A?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in Pune, India" />
