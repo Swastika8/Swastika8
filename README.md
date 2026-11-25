@@ -65,7 +65,7 @@
 | [**🛰️ ORION**](https://github.com/Swastika8/ORION) | An *in-progress* satellite visualization and orbital-risk intelligence platform. | React, Three.js, FastAPI, Python |
 | [**🧬 CampusGenome**](https://github.com/Swastika8/SEML_CampusGenome) | A student-powered campus knowledge space for finding the things nobody tells you. | React, Node.js, PostgreSQL |
 | [**🔄 Enola ETL**](https://github.com/Swastika8/Enola-ETL) | Making the messy journey from spreadsheets to a database a little smoother. | Python, data migration |
-| [**🏦 Banking Portal**](https://github.com/Swastika8/Banking-Portal) | A banking portal experiment with separate frontend and backend codebases. | TypeScript, full-stack |
+| [**🌸 Sekai**](https://github.com/Swastika8/blog_site) | My personal journal in a Japanese garden. Scroll past the waterfall, read an essay, and send a ripple through the koi pond. | React, Three.js, Node.js, SQLite |
 
 <p align="right"><a href="https://github.com/Swastika8?tab=repositories"><b>see the entire project galaxy →</b></a></p>
 
