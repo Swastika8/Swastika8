@@ -14,7 +14,7 @@ I build full-stack applications, data migration tools and interactive visualizat
 
 **Web app · Academic project**
 
-An unofficial campus forum for sharing questions, guides, events and student resources. The code includes authenticated communities, threaded discussions, voting and moderation, plus a local demo backed by PGlite.
+An unofficial campus forum for sharing questions, guides, events and student resources. Public communities offer threaded discussions, voting and moderation with authenticated writes. The repository includes a PGlite-backed local demo.
 
 **Stack** · React, JavaScript, Node.js, Express, PostgreSQL, Tailwind CSS
 
